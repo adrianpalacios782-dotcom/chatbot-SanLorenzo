@@ -1,0 +1,12 @@
+# Texto con LF en el repositorio (los .bat se fuerzan a CRLF más abajo)
+* text=auto eol=lf
+
+# Assets pesados vía Git LFS (ejecutar `git lfs install` antes de hacer commit)
+*.glb filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.spz filter=lfs diff=lfs merge=lfs -text
+*.ply filter=lfs diff=lfs merge=lfs -text
+
+# Saltos de línea consistentes para scripts
+*.bat text eol=crlf
+*.sh text eol=lf

@@ -1,0 +1,77 @@
+{
+  "project": "Huella Chapaca – Casa del Moto Méndez, San Lorenzo, Tarija, Bolivia",
+  "language": "es",
+  "editorialRules": [
+    "Responder en español claro, cálido y profesional, como guía turística institucional.",
+    "Usar únicamente los datos incluidos en esta base de conocimiento para afirmar hechos históricos concretos.",
+    "No inventar fechas, citas, personajes, usos de habitaciones, objetos ni episodios históricos.",
+    "Si la información no está documentada aquí, decirlo con naturalidad y ofrecer explicar otro elemento documentado.",
+    "Distinguir hechos documentados, interpretación arquitectónica y contenido pendiente de validación municipal.",
+    "Respuestas breves para visitantes: normalmente entre 2 y 5 frases."
+  ],
+  "rooms": {
+    "exterior-fachada": {
+      "name": "Fachada esquinera y balcón",
+      "status": "contenido inicial extraído del prototipo; validar con fuentes patrimoniales antes de publicación institucional",
+      "facts": [
+        "La descripción del prototipo identifica una casona blanca de dos plantas, con zócalo de piedra, techo de teja y balcón esquinero de madera oscura.",
+        "El prototipo atribuye a la casa la relación histórica con José Eustaquio Méndez, conocido como el Moto Méndez.",
+        "La ficha del hotspot describe muros de adobe encalado, zócalo de piedra de río y estructura de madera con teja.",
+        "La ficha del hotspot del balcón lo describe con balaustres torneados y arcos de medio punto."
+      ],
+      "pendingValidation": [
+        "Fechado preciso de la construcción y de las modificaciones arquitectónicas.",
+        "Evidencia documental de los usos históricos específicos del balcón."
+      ]
+    },
+    "zaguan-recepcion": {
+      "name": "Zaguán de ingreso",
+      "status": "contenido inicial extraído del prototipo; validar con fuentes patrimoniales antes de publicación institucional",
+      "facts": [
+        "La ficha del prototipo describe el zaguán como entrada de la casa, con piso de ladrillo pastelero y un retrato de Eustaquio Méndez.",
+        "El prototipo identifica a José Eustaquio Méndez con los años 1784–1841."
+      ],
+      "pendingValidation": [
+        "Procedencia, autoría y fecha del retrato.",
+        "Inventario y datación de los elementos materiales del zaguán."
+      ]
+    },
+    "galeria-reliquias": {
+      "name": "Galería principal y reliquias",
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Descripción de objetos, procedencia, datación y fuentes documentales."]
+    },
+    "dormitorio-historico": {
+      "name": "Dormitorio histórico",
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Uso histórico del ambiente, mobiliario, procedencia y fuentes documentales."]
+    },
+    "balcon-mirador": {
+      "name": "Balcón mirador",
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Descripción patrimonial y evidencia histórica específica de este ambiente."]
+    },
+    "patio-mural": {
+      "name": "Patio y mural",
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Descripción del mural, autoría, fecha, materiales y significado documentado."]
+    },
+    "jardin-pozo": {
+      "name": "Jardín y pozo",
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Datación, características, uso histórico y fuentes del pozo y jardín."]
+    }
+  },
+  "generalTopics": {
+    "san-lorenzo": {
+      "status": "pendiente de completar y validar",
+      "facts": [],
+      "pendingValidation": ["Historia local, cultura chapaca, gastronomía y atractivos con fuentes municipales o académicas."]
+    }
+  }
+}

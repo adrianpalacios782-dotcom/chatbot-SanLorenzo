@@ -1,0 +1,19 @@
+# Variables de entorno y secretos (nunca subir claves)
+.env
+.env.*
+!.env.example
+
+# Dependencias y compilación
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Respaldos, logs y archivos del sistema / editor
+*.backup
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
